@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T15:30:35Z",
+  "generated_at": "2026-12-03T16:47:27Z",
   "export_date": "2026-12-03",
   "board_date": "2026-12-03",
   "results_through": "2026-12-02",
   "model_version": "v2",
-  "odds_fetched_at": "2026-12-03T15:30:33Z",
+  "odds_fetched_at": "2026-12-03T16:47:26Z",
   "rules": {
    "min_confidence": 0.6,
    "min_edge": 0.03,
@@ -37,8 +37,8 @@
     "away": 360,
     "home": -467,
     "book": "draftkings",
-    "book_updated": "2026-12-03T15:30:14Z",
-    "fetched_at": "2026-12-03T15:30:33Z"
+    "book_updated": "2026-12-03T16:46:42Z",
+    "fetched_at": "2026-12-03T16:47:26Z"
    },
    "pick_odds": -467,
    "implied_prob": 0.8236,
@@ -68,8 +68,8 @@
     "away": -162,
     "home": 136,
     "book": "draftkings",
-    "book_updated": "2026-12-03T15:30:14Z",
-    "fetched_at": "2026-12-03T15:30:33Z"
+    "book_updated": "2026-12-03T16:46:42Z",
+    "fetched_at": "2026-12-03T16:47:26Z"
    },
    "pick_odds": 136,
    "implied_prob": 0.4237,
@@ -96,18 +96,18 @@
    "limit_odds": -183,
    "tip": "2026-12-04T03:10:00Z",
    "odds": {
-    "away": 320,
-    "home": -408,
+    "away": 331,
+    "home": -423,
     "book": "draftkings",
-    "book_updated": "2026-12-03T15:30:14Z",
-    "fetched_at": "2026-12-03T15:30:33Z"
+    "book_updated": "2026-12-03T16:46:42Z",
+    "fetched_at": "2026-12-03T16:47:26Z"
    },
-   "pick_odds": -408,
-   "implied_prob": 0.8031,
-   "edge": -0.1261,
+   "pick_odds": -423,
+   "implied_prob": 0.8088,
+   "edge": -0.1318,
    "decision": {
     "action": "skip",
-    "reason": "-408 is shorter than the -250 cap",
+    "reason": "-423 is shorter than the -250 cap",
     "source": "auto"
    }
   }
