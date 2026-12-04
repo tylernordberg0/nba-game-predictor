@@ -94,3 +94,4 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-03,0022600337,WAS @ MIA,MIA,0.8151,-467.0000,-0.0085,skip,-467 is shorter than the -250 cap,2026-12-03T16:47:26Z
 2026-12-03,0022600338,CLE @ CHI,CHI,0.6998,136.0000,0.2761,skip,"edge +27.6% looks too good: Norman Powell (30 min), Caleb Wilson (31 min) out",2026-12-03T16:47:26Z
 2026-12-03,0022600340,UTA @ POR,POR,0.6770,-423.0000,-0.1318,skip,-423 is shorter than the -250 cap,2026-12-03T16:47:26Z
+2026-12-04,0022601203,SAS @ DAL,SAS,0.6525,-337.0000,-0.1186,skip,-337 is shorter than the -250 cap,2026-12-04T15:36:40Z
