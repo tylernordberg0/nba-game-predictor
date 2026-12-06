@@ -96,3 +96,7 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-03,0022600340,UTA @ POR,POR,0.6770,-423.0000,-0.1318,skip,-423 is shorter than the -250 cap,2026-12-03T16:47:26Z
 2026-12-04,0022601203,SAS @ DAL,SAS,0.6525,-337.0000,-0.1186,skip,-337 is shorter than the -250 cap,2026-12-04T15:36:40Z
 2026-12-05,0022601204,MEM @ POR,POR,0.6019,-192.0000,-0.0556,skip,-192 is worse than the -133 limit,2026-12-05T18:09:23Z
+2026-12-06,0022601209,LAC @ MIN,MIN,0.7707,-358.0000,-0.0109,skip,-358 is shorter than the -250 cap,2026-12-06T15:33:47Z
+2026-12-06,0022601205,PHX @ HOU,HOU,0.7293,-438.0000,-0.0849,skip,-438 is shorter than the -250 cap,2026-12-06T15:33:47Z
+2026-12-06,0022601211,SAC @ DEN,DEN,0.7234,-940.0000,-0.1805,skip,-940 is shorter than the -250 cap,2026-12-06T15:33:47Z
+2026-12-06,0022601208,WAS @ NYK,NYK,0.6607,-468.0000,-0.1632,skip,-468 is shorter than the -250 cap,2026-12-06T15:33:47Z
