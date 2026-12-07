@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T04:10:11Z",
-  "export_date": "2026-12-06",
-  "board_date": "2026-12-06",
-  "results_through": "2026-12-05",
+  "generated_at": "2026-12-07T15:30:05Z",
+  "export_date": "2026-12-07",
+  "board_date": "2026-12-07",
+  "results_through": "2026-12-06",
   "model_version": "v2",
-  "odds_fetched_at": "2026-12-06T15:33:47Z",
+  "odds_fetched_at": "2026-12-07T15:30:04Z",
   "rules": {
    "min_confidence": 0.6,
    "min_edge": 0.03,
@@ -19,219 +19,126 @@
  },
  "games": [
   {
-   "game_id": "0022601209",
-   "date": "2026-12-06",
-   "away": "LAC",
-   "home": "MIN",
-   "pick": "MIN",
-   "home_win_prob": 0.7707,
-   "confidence": 0.7707,
+   "game_id": "0022601214",
+   "date": "2026-12-07",
+   "away": "BKN",
+   "home": "CHI",
+   "pick": "CHI",
+   "home_win_prob": 0.7582,
+   "confidence": 0.7582,
    "rating": "BEST BET",
-   "predicted_at": "2026-12-06T15:33:47Z",
+   "predicted_at": "2026-12-07T15:30:04Z",
    "winner": null,
    "correct": null,
-   "fair_odds": -336,
-   "limit_odds": -285,
-   "tip": "2026-12-07T00:10:00Z",
+   "fair_odds": -313,
+   "limit_odds": -267,
+   "tip": "2026-12-08T01:10:00Z",
    "odds": {
-    "away": 286,
-    "home": -358,
+    "away": 136,
+    "home": -161,
     "book": "draftkings",
-    "book_updated": "2026-12-06T15:33:29Z",
-    "fetched_at": "2026-12-06T15:33:47Z"
+    "book_updated": "2026-12-07T15:29:22Z",
+    "fetched_at": "2026-12-07T15:30:04Z"
    },
-   "pick_odds": -358,
-   "implied_prob": 0.7817,
-   "edge": -0.011,
+   "pick_odds": -161,
+   "implied_prob": 0.6169,
+   "edge": 0.1413,
    "decision": {
     "action": "skip",
-    "reason": "no DraftKings moneyline",
+    "reason": "edge +14.1% looks too good: Norman Powell (30 min), Caleb Wilson (31 min) out",
     "source": "auto"
    }
   },
   {
-   "game_id": "0022601205",
-   "date": "2026-12-06",
-   "away": "PHX",
-   "home": "HOU",
-   "pick": "HOU",
-   "home_win_prob": 0.7293,
-   "confidence": 0.7293,
+   "game_id": "0022601215",
+   "date": "2026-12-07",
+   "away": "GSW",
+   "home": "NOP",
+   "pick": "NOP",
+   "home_win_prob": 0.7079,
+   "confidence": 0.7079,
    "rating": "BEST BET",
-   "predicted_at": "2026-12-06T15:33:47Z",
+   "predicted_at": "2026-12-07T15:30:04Z",
    "winner": null,
    "correct": null,
-   "fair_odds": -269,
-   "limit_odds": -232,
-   "tip": "2026-12-06T20:40:00Z",
+   "fair_odds": -242,
+   "limit_odds": -210,
+   "tip": "2026-12-08T01:10:00Z",
    "odds": {
-    "away": 341,
-    "home": -438,
+    "away": -155,
+    "home": 130,
     "book": "draftkings",
-    "book_updated": "2026-12-06T15:33:29Z",
-    "fetched_at": "2026-12-06T15:33:47Z"
+    "book_updated": "2026-12-07T15:29:22Z",
+    "fetched_at": "2026-12-07T15:30:04Z"
    },
-   "pick_odds": -438,
-   "implied_prob": 0.8141,
-   "edge": -0.0848,
+   "pick_odds": 130,
+   "implied_prob": 0.4348,
+   "edge": 0.2731,
    "decision": {
-    "action": "skip",
-    "reason": "no DraftKings moneyline",
+    "action": "bet",
+    "reason": "",
     "source": "auto"
    }
   },
   {
-   "game_id": "0022601211",
-   "date": "2026-12-06",
-   "away": "SAC",
-   "home": "DEN",
-   "pick": "DEN",
-   "home_win_prob": 0.7234,
-   "confidence": 0.7234,
-   "rating": "BEST BET",
-   "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null,
-   "fair_odds": -261,
-   "limit_odds": -226,
-   "tip": "2026-12-07T02:10:00Z",
-   "odds": {
-    "away": 630,
-    "home": -940,
-    "book": "draftkings",
-    "book_updated": "2026-12-06T15:33:29Z",
-    "fetched_at": "2026-12-06T15:33:47Z"
-   },
-   "pick_odds": -940,
-   "implied_prob": 0.9038,
-   "edge": -0.1804,
-   "decision": {
-    "action": "skip",
-    "reason": "no DraftKings moneyline",
-    "source": "auto"
-   }
-  },
-  {
-   "game_id": "0022601208",
-   "date": "2026-12-06",
-   "away": "WAS",
-   "home": "NYK",
-   "pick": "NYK",
-   "home_win_prob": 0.6607,
-   "confidence": 0.6607,
-   "rating": "BEST BET",
-   "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null,
-   "fair_odds": -194,
-   "limit_odds": -170,
-   "tip": "2026-12-06T23:10:00Z",
-   "odds": {
-    "away": 361,
-    "home": -468,
-    "book": "draftkings",
-    "book_updated": "2026-12-06T15:33:29Z",
-    "fetched_at": "2026-12-06T15:33:47Z"
-   },
-   "pick_odds": -468,
-   "implied_prob": 0.8239,
-   "edge": -0.1632,
-   "decision": {
-    "action": "skip",
-    "reason": "no DraftKings moneyline",
-    "source": "auto"
-   }
-  },
-  {
-   "game_id": "0022601206",
-   "date": "2026-12-06",
-   "away": "MIL",
-   "home": "UTA",
-   "pick": "UTA",
-   "home_win_prob": 0.5805,
-   "confidence": 0.5805,
+   "game_id": "0022601212",
+   "date": "2026-12-07",
+   "away": "MIA",
+   "home": "IND",
+   "pick": "MIA",
+   "home_win_prob": 0.3705,
+   "confidence": 0.6295,
    "rating": "Good",
-   "predicted_at": "2026-12-06T15:33:47Z",
+   "predicted_at": "2026-12-07T15:30:04Z",
    "winner": null,
    "correct": null,
-   "fair_odds": -138,
-   "limit_odds": -122,
-   "tip": "2026-12-06T22:10:00Z",
+   "fair_odds": -169,
+   "limit_odds": -149,
+   "tip": "2026-12-08T00:10:00Z",
    "odds": {
-    "away": 119,
-    "home": -141,
+    "away": 100,
+    "home": -119,
     "book": "draftkings",
-    "book_updated": "2026-12-06T15:33:29Z",
-    "fetched_at": "2026-12-06T15:33:47Z"
+    "book_updated": "2026-12-07T15:29:22Z",
+    "fetched_at": "2026-12-07T15:30:04Z"
    },
-   "pick_odds": -141,
-   "implied_prob": 0.5851,
-   "edge": -0.0046,
+   "pick_odds": 100,
+   "implied_prob": 0.5,
+   "edge": 0.1295,
    "decision": {
-    "action": "skip",
-    "reason": "under the 60% confidence bar",
+    "action": "bet",
+    "reason": "",
     "source": "auto"
    }
   },
   {
-   "game_id": "0022601207",
-   "date": "2026-12-06",
-   "away": "ORL",
-   "home": "CLE",
-   "pick": "ORL",
-   "home_win_prob": 0.4688,
-   "confidence": 0.5312,
-   "rating": "Lean",
-   "predicted_at": "2026-12-06T15:33:47Z",
+   "game_id": "0022601213",
+   "date": "2026-12-07",
+   "away": "CHA",
+   "home": "TOR",
+   "pick": "TOR",
+   "home_win_prob": 0.6289,
+   "confidence": 0.6289,
+   "rating": "Good",
+   "predicted_at": "2026-12-07T15:30:04Z",
    "winner": null,
    "correct": null,
-   "fair_odds": -113,
-   "limit_odds": -100,
-   "tip": "2026-12-06T23:10:00Z",
+   "fair_odds": -169,
+   "limit_odds": -149,
+   "tip": "2026-12-08T00:40:00Z",
    "odds": {
-    "away": -104,
-    "home": -113,
+    "away": 196,
+    "home": -237,
     "book": "draftkings",
-    "book_updated": "2026-12-06T15:33:29Z",
-    "fetched_at": "2026-12-06T15:33:47Z"
+    "book_updated": "2026-12-07T15:29:22Z",
+    "fetched_at": "2026-12-07T15:30:04Z"
    },
-   "pick_odds": -104,
-   "implied_prob": 0.5098,
-   "edge": 0.0214,
+   "pick_odds": -237,
+   "implied_prob": 0.7033,
+   "edge": -0.0744,
    "decision": {
     "action": "skip",
-    "reason": "under the 60% confidence bar",
-    "source": "auto"
-   }
-  },
-  {
-   "game_id": "0022601210",
-   "date": "2026-12-06",
-   "away": "LAL",
-   "home": "OKC",
-   "pick": "OKC",
-   "home_win_prob": 0.5302,
-   "confidence": 0.5302,
-   "rating": "Lean",
-   "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null,
-   "fair_odds": -112,
-   "limit_odds": -100,
-   "tip": "2026-12-07T00:10:00Z",
-   "odds": {
-    "away": -106,
-    "home": -112,
-    "book": "draftkings",
-    "book_updated": "2026-12-06T15:33:29Z",
-    "fetched_at": "2026-12-06T15:33:47Z"
-   },
-   "pick_odds": -112,
-   "implied_prob": 0.5283,
-   "edge": 0.0019,
-   "decision": {
-    "action": "skip",
-    "reason": "under the 60% confidence bar",
+    "reason": "-237 is worse than the -149 limit",
     "source": "auto"
    }
   }
@@ -2754,8 +2661,8 @@
    "confidence": 0.7707,
    "model_version": "v2",
    "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null
+   "winner": "MIN",
+   "correct": 1
   },
   {
    "date": "2026-12-06",
@@ -2766,8 +2673,8 @@
    "confidence": 0.7293,
    "model_version": "v2",
    "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null
+   "winner": "HOU",
+   "correct": 1
   },
   {
    "date": "2026-12-06",
@@ -2778,8 +2685,8 @@
    "confidence": 0.7234,
    "model_version": "v2",
    "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null
+   "winner": "DEN",
+   "correct": 1
   },
   {
    "date": "2026-12-06",
@@ -2790,8 +2697,8 @@
    "confidence": 0.6607,
    "model_version": "v2",
    "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null
+   "winner": "WAS",
+   "correct": 0
   },
   {
    "date": "2026-12-06",
@@ -2802,8 +2709,8 @@
    "confidence": 0.5805,
    "model_version": "v2",
    "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null
+   "winner": "UTA",
+   "correct": 1
   },
   {
    "date": "2026-12-06",
@@ -2814,8 +2721,8 @@
    "confidence": 0.5312,
    "model_version": "v2",
    "predicted_at": "2026-12-06T15:33:47Z",
-   "winner": null,
-   "correct": null
+   "winner": "ORL",
+   "correct": 1
   },
   {
    "date": "2026-12-06",
@@ -2826,6 +2733,54 @@
    "confidence": 0.5302,
    "model_version": "v2",
    "predicted_at": "2026-12-06T15:33:47Z",
+   "winner": "LAL",
+   "correct": 0
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601214",
+   "away": "BKN",
+   "home": "CHI",
+   "pick": "CHI",
+   "confidence": 0.7582,
+   "model_version": "v2",
+   "predicted_at": "2026-12-07T15:30:04Z",
+   "winner": null,
+   "correct": null
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601215",
+   "away": "GSW",
+   "home": "NOP",
+   "pick": "NOP",
+   "confidence": 0.7079,
+   "model_version": "v2",
+   "predicted_at": "2026-12-07T15:30:04Z",
+   "winner": null,
+   "correct": null
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601212",
+   "away": "MIA",
+   "home": "IND",
+   "pick": "MIA",
+   "confidence": 0.6295,
+   "model_version": "v2",
+   "predicted_at": "2026-12-07T15:30:04Z",
+   "winner": null,
+   "correct": null
+  },
+  {
+   "date": "2026-12-07",
+   "game_id": "0022601213",
+   "away": "CHA",
+   "home": "TOR",
+   "pick": "TOR",
+   "confidence": 0.6289,
+   "model_version": "v2",
+   "predicted_at": "2026-12-07T15:30:04Z",
    "winner": null,
    "correct": null
   }
@@ -3322,6 +3277,40 @@
    "placed_at": "2026-11-30T17:59:53Z",
    "result": "W",
    "profit": 8.0,
+   "source": "auto"
+  },
+  {
+   "seq": 30,
+   "date": "2026-12-07",
+   "game_id": "0022601215",
+   "matchup": "GSW @ NOP",
+   "pick": "NOP",
+   "model_prob": 0.7079,
+   "odds": 130,
+   "implied_prob": 0.4348,
+   "edge": 0.2731,
+   "stake": 10.0,
+   "book": "draftkings",
+   "placed_at": "2026-12-07T15:30:04Z",
+   "result": null,
+   "profit": null,
+   "source": "auto"
+  },
+  {
+   "seq": 31,
+   "date": "2026-12-07",
+   "game_id": "0022601212",
+   "matchup": "MIA @ IND",
+   "pick": "MIA",
+   "model_prob": 0.6295,
+   "odds": 100,
+   "implied_prob": 0.5,
+   "edge": 0.1295,
+   "stake": 10.0,
+   "book": "draftkings",
+   "placed_at": "2026-12-07T15:30:04Z",
+   "result": null,
+   "profit": null,
    "source": "auto"
   }
  ],
