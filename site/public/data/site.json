@@ -1,11 +1,11 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T15:30:05Z",
-  "export_date": "2026-12-07",
-  "board_date": "2026-12-07",
-  "results_through": "2026-12-06",
+  "generated_at": "2026-12-08T15:34:22Z",
+  "export_date": "2026-12-08",
+  "board_date": "2026-12-08",
+  "results_through": "2026-12-07",
   "model_version": "v2",
-  "odds_fetched_at": "2026-12-07T15:30:04Z",
+  "odds_fetched_at": "2026-12-08T15:34:21Z",
   "rules": {
    "min_confidence": 0.6,
    "min_edge": 0.03,
@@ -19,61 +19,30 @@
  },
  "games": [
   {
-   "game_id": "0022601214",
-   "date": "2026-12-07",
-   "away": "BKN",
-   "home": "CHI",
-   "pick": "CHI",
-   "home_win_prob": 0.7582,
-   "confidence": 0.7582,
-   "rating": "BEST BET",
-   "predicted_at": "2026-12-07T15:30:04Z",
+   "game_id": "0022601229",
+   "date": "2026-12-08",
+   "away": "BOS",
+   "home": "ATL",
+   "pick": "ATL",
+   "home_win_prob": 0.6349,
+   "confidence": 0.6349,
+   "rating": "Good",
+   "predicted_at": "2026-12-08T15:34:21Z",
    "winner": null,
    "correct": null,
-   "fair_odds": -313,
-   "limit_odds": -267,
-   "tip": "2026-12-08T01:10:00Z",
+   "fair_odds": -173,
+   "limit_odds": -153,
+   "tip": "2026-12-09T00:10:00Z",
    "odds": {
-    "away": 136,
-    "home": -161,
+    "away": -197,
+    "home": 165,
     "book": "draftkings",
-    "book_updated": "2026-12-07T15:29:22Z",
-    "fetched_at": "2026-12-07T15:30:04Z"
+    "book_updated": "2026-12-08T15:33:25Z",
+    "fetched_at": "2026-12-08T15:34:21Z"
    },
-   "pick_odds": -161,
-   "implied_prob": 0.6169,
-   "edge": 0.1413,
-   "decision": {
-    "action": "skip",
-    "reason": "edge +14.1% looks too good: Norman Powell (30 min), Caleb Wilson (31 min) out",
-    "source": "auto"
-   }
-  },
-  {
-   "game_id": "0022601215",
-   "date": "2026-12-07",
-   "away": "GSW",
-   "home": "NOP",
-   "pick": "NOP",
-   "home_win_prob": 0.7079,
-   "confidence": 0.7079,
-   "rating": "BEST BET",
-   "predicted_at": "2026-12-07T15:30:04Z",
-   "winner": null,
-   "correct": null,
-   "fair_odds": -242,
-   "limit_odds": -210,
-   "tip": "2026-12-08T01:10:00Z",
-   "odds": {
-    "away": -155,
-    "home": 130,
-    "book": "draftkings",
-    "book_updated": "2026-12-07T15:29:22Z",
-    "fetched_at": "2026-12-07T15:30:04Z"
-   },
-   "pick_odds": 130,
-   "implied_prob": 0.4348,
-   "edge": 0.2731,
+   "pick_odds": 165,
+   "implied_prob": 0.3774,
+   "edge": 0.2575,
    "decision": {
     "action": "bet",
     "reason": "",
@@ -81,64 +50,33 @@
    }
   },
   {
-   "game_id": "0022601212",
-   "date": "2026-12-07",
-   "away": "MIA",
-   "home": "IND",
-   "pick": "MIA",
-   "home_win_prob": 0.3705,
-   "confidence": 0.6295,
-   "rating": "Good",
-   "predicted_at": "2026-12-07T15:30:04Z",
+   "game_id": "0022601230",
+   "date": "2026-12-08",
+   "away": "SAS",
+   "home": "MEM",
+   "pick": "MEM",
+   "home_win_prob": 0.5075,
+   "confidence": 0.5075,
+   "rating": "Toss-up",
+   "predicted_at": "2026-12-08T15:34:21Z",
    "winner": null,
    "correct": null,
-   "fair_odds": -169,
-   "limit_odds": -149,
-   "tip": "2026-12-08T00:10:00Z",
+   "fair_odds": -103,
+   "limit_odds": 110,
+   "tip": "2026-12-09T02:40:00Z",
    "odds": {
-    "away": 100,
-    "home": -119,
+    "away": -354,
+    "home": 283,
     "book": "draftkings",
-    "book_updated": "2026-12-07T15:29:22Z",
-    "fetched_at": "2026-12-07T15:30:04Z"
+    "book_updated": "2026-12-08T15:33:25Z",
+    "fetched_at": "2026-12-08T15:34:21Z"
    },
-   "pick_odds": 100,
-   "implied_prob": 0.5,
-   "edge": 0.1295,
-   "decision": {
-    "action": "bet",
-    "reason": "",
-    "source": "auto"
-   }
-  },
-  {
-   "game_id": "0022601213",
-   "date": "2026-12-07",
-   "away": "CHA",
-   "home": "TOR",
-   "pick": "TOR",
-   "home_win_prob": 0.6289,
-   "confidence": 0.6289,
-   "rating": "Good",
-   "predicted_at": "2026-12-07T15:30:04Z",
-   "winner": null,
-   "correct": null,
-   "fair_odds": -169,
-   "limit_odds": -149,
-   "tip": "2026-12-08T00:40:00Z",
-   "odds": {
-    "away": 196,
-    "home": -237,
-    "book": "draftkings",
-    "book_updated": "2026-12-07T15:29:22Z",
-    "fetched_at": "2026-12-07T15:30:04Z"
-   },
-   "pick_odds": -237,
-   "implied_prob": 0.7033,
-   "edge": -0.0744,
+   "pick_odds": 283,
+   "implied_prob": 0.2611,
+   "edge": 0.2464,
    "decision": {
     "action": "skip",
-    "reason": "-237 is worse than the -149 limit",
+    "reason": "under the 60% confidence bar",
     "source": "auto"
    }
   }
@@ -2745,8 +2683,8 @@
    "confidence": 0.7582,
    "model_version": "v2",
    "predicted_at": "2026-12-07T15:30:04Z",
-   "winner": null,
-   "correct": null
+   "winner": "BKN",
+   "correct": 0
   },
   {
    "date": "2026-12-07",
@@ -2757,8 +2695,8 @@
    "confidence": 0.7079,
    "model_version": "v2",
    "predicted_at": "2026-12-07T15:30:04Z",
-   "winner": null,
-   "correct": null
+   "winner": "GSW",
+   "correct": 0
   },
   {
    "date": "2026-12-07",
@@ -2769,8 +2707,8 @@
    "confidence": 0.6295,
    "model_version": "v2",
    "predicted_at": "2026-12-07T15:30:04Z",
-   "winner": null,
-   "correct": null
+   "winner": "IND",
+   "correct": 0
   },
   {
    "date": "2026-12-07",
@@ -2781,6 +2719,30 @@
    "confidence": 0.6289,
    "model_version": "v2",
    "predicted_at": "2026-12-07T15:30:04Z",
+   "winner": "TOR",
+   "correct": 1
+  },
+  {
+   "date": "2026-12-08",
+   "game_id": "0022601229",
+   "away": "BOS",
+   "home": "ATL",
+   "pick": "ATL",
+   "confidence": 0.6349,
+   "model_version": "v2",
+   "predicted_at": "2026-12-08T15:34:21Z",
+   "winner": null,
+   "correct": null
+  },
+  {
+   "date": "2026-12-08",
+   "game_id": "0022601230",
+   "away": "SAS",
+   "home": "MEM",
+   "pick": "MEM",
+   "confidence": 0.5075,
+   "model_version": "v2",
+   "predicted_at": "2026-12-08T15:34:21Z",
    "winner": null,
    "correct": null
   }
@@ -3292,8 +3254,8 @@
    "stake": 10.0,
    "book": "draftkings",
    "placed_at": "2026-12-07T15:30:04Z",
-   "result": null,
-   "profit": null,
+   "result": "L",
+   "profit": -10.0,
    "source": "auto"
   },
   {
@@ -3309,6 +3271,23 @@
    "stake": 10.0,
    "book": "draftkings",
    "placed_at": "2026-12-07T15:30:04Z",
+   "result": "L",
+   "profit": -10.0,
+   "source": "auto"
+  },
+  {
+   "seq": 32,
+   "date": "2026-12-08",
+   "game_id": "0022601229",
+   "matchup": "BOS @ ATL",
+   "pick": "ATL",
+   "model_prob": 0.6349,
+   "odds": 165,
+   "implied_prob": 0.3774,
+   "edge": 0.2575,
+   "stake": 10.0,
+   "book": "draftkings",
+   "placed_at": "2026-12-08T15:34:21Z",
    "result": null,
    "profit": null,
    "source": "auto"
