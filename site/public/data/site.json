@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T15:34:22Z",
-  "export_date": "2026-12-08",
+  "generated_at": "2026-12-09T15:30:11Z",
+  "export_date": "2026-12-09",
   "board_date": "2026-12-08",
-  "results_through": "2026-12-07",
+  "results_through": "2026-12-08",
   "model_version": "v2",
   "odds_fetched_at": "2026-12-08T15:34:21Z",
   "rules": {
@@ -28,8 +28,8 @@
    "confidence": 0.6349,
    "rating": "Good",
    "predicted_at": "2026-12-08T15:34:21Z",
-   "winner": null,
-   "correct": null,
+   "winner": "BOS",
+   "correct": 0,
    "fair_odds": -173,
    "limit_odds": -153,
    "tip": "2026-12-09T00:10:00Z",
@@ -59,8 +59,8 @@
    "confidence": 0.5075,
    "rating": "Toss-up",
    "predicted_at": "2026-12-08T15:34:21Z",
-   "winner": null,
-   "correct": null,
+   "winner": "SAS",
+   "correct": 0,
    "fair_odds": -103,
    "limit_odds": 110,
    "tip": "2026-12-09T02:40:00Z",
@@ -2731,8 +2731,8 @@
    "confidence": 0.6349,
    "model_version": "v2",
    "predicted_at": "2026-12-08T15:34:21Z",
-   "winner": null,
-   "correct": null
+   "winner": "BOS",
+   "correct": 0
   },
   {
    "date": "2026-12-08",
@@ -2743,8 +2743,8 @@
    "confidence": 0.5075,
    "model_version": "v2",
    "predicted_at": "2026-12-08T15:34:21Z",
-   "winner": null,
-   "correct": null
+   "winner": "SAS",
+   "correct": 0
   }
  ],
  "bets": [
@@ -3288,8 +3288,8 @@
    "stake": 10.0,
    "book": "draftkings",
    "placed_at": "2026-12-08T15:34:21Z",
-   "result": null,
-   "profit": null,
+   "result": "L",
+   "profit": -10.0,
    "source": "auto"
   }
  ],
