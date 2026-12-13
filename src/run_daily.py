@@ -21,12 +21,13 @@ from datetime import date, datetime, timedelta, timezone
 import pandas as pd
 
 from src import config
-from src.data import get_schedule, load_game_logs, team_abbreviations
+from src.data import get_schedule, load_game_logs, scoreboard_winners, team_abbreviations
 from src.features import build_game_table, current_team_form
 from src.model import home_win_probability, train
 from src.auto_bet import run_auto_bets
 from src.betting import load_bets, print_record, save_bets, settle
-from src.tracking import fill_results, load_predictions, print_results, record, save_predictions
+from src.tracking import (fill_results, fill_results_from, is_regular_season, load_predictions,
+                          print_results, record, save_predictions)
 
 
 def rating(conf: float) -> str:
@@ -59,12 +60,25 @@ def main() -> None:
     preds = load_predictions()
     unscored = preds["winner"].isna().copy()
     preds = fill_results(preds, logs)
+    # Games outside the regular-season logs (the NBA Cup championship) get
+    # their result from that day's scoreboard instead.
+    other = preds["winner"].isna() & ~is_regular_season(preds["game_id"]) & (preds["date"] < day.isoformat())
+    for d in sorted(preds.loc[other, "date"].unique()):
+        try:
+            preds = fill_results_from(preds, scoreboard_winners(date.fromisoformat(d)))
+        except Exception as e:  # a missing result here never blocks today's picks
+            logging.warning("Couldn't get results for %s from the scoreboard (%s)", d, type(e).__name__)
     print_results(preds, unscored & preds["winner"].notna())
     yesterday = (day - timedelta(days=1)).isoformat()
     y = preds[preds["date"] == yesterday]
-    yesterday_complete = y["winner"].notna().all()
+    # Only regular-season games feed team form, so only they must be final
+    # before today's picks are saved.
+    y_regular = y.loc[is_regular_season(y["game_id"])]
+    yesterday_complete = y_regular["winner"].notna().all()
     if not yesterday_complete:
-        print(f"  ({int(y['winner'].isna().sum())} game(s) from {yesterday} not final yet)")
+        print(f"  ({int(y_regular['winner'].isna().sum())} game(s) from {yesterday} not final yet)")
+    elif y["winner"].isna().any():
+        print(f"  ({int(y['winner'].isna().sum())} non-regular-season game(s) from {yesterday} without a result yet)")
     bets = settle(load_bets(), preds)  # settles and prints any bets on those games
 
     # 2. Train

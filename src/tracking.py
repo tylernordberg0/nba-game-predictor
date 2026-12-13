@@ -36,6 +36,21 @@ def fill_results(preds: pd.DataFrame, logs: pd.DataFrame) -> pd.DataFrame:
     return preds
 
 
+def is_regular_season(game_ids: pd.Series) -> pd.Series:
+    """True for regular-season game IDs (they start 002). Others (006 = NBA Cup
+    championship) are not in the regular-season game logs and don't feed team
+    form. Always returns a bool Series, so it is safe on an empty frame."""
+    return game_ids.astype(str).str.startswith("002").astype(bool)
+
+
+def fill_results_from(preds: pd.DataFrame, winners: dict[str, str]) -> pd.DataFrame:
+    """Fill winner/correct for unscored games from a GAME_ID -> winner map."""
+    unscored = preds["winner"].isna() & preds["game_id"].isin(winners.keys())
+    preds.loc[unscored, "winner"] = preds.loc[unscored, "game_id"].map(winners)
+    preds.loc[unscored, "correct"] = (preds.loc[unscored, "pick"] == preds.loc[unscored, "winner"]).astype(int)
+    return preds
+
+
 def print_results(preds: pd.DataFrame, newly: pd.Series) -> None:
     """Print each game scored in this run, grouped by date. If nothing new was
     scored (e.g. a second run the same day), show the most recent day with results."""

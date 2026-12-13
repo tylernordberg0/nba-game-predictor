@@ -76,5 +76,22 @@ def get_schedule(d: date) -> pd.DataFrame:
     return games[["GAME_ID", "HOME_TEAM_ID", "VISITOR_TEAM_ID", "GAME_STATUS_ID"]].drop_duplicates("GAME_ID")
 
 
+def scoreboard_winners(d: date) -> dict[str, str]:
+    """GAME_ID -> winning team abbreviation for every final game on date d.
+
+    Used for games that never appear in the regular-season game logs, such as
+    the NBA Cup championship (game IDs starting 006), which doesn't count as a
+    regular-season game.
+    """
+    sb = scoreboardv2.ScoreboardV2(game_date=d.strftime("%Y-%m-%d"), timeout=60).get_data_frames()
+    header, lines = sb[0], sb[1]
+    final = set(header.loc[header["GAME_STATUS_ID"] == 3, "GAME_ID"])
+    winners = {}
+    for gid, g in lines[lines["GAME_ID"].isin(final)].groupby("GAME_ID"):
+        if len(g) == 2 and g["PTS"].notna().all() and g["PTS"].nunique() == 2:
+            winners[gid] = g.loc[g["PTS"].idxmax(), "TEAM_ABBREVIATION"]
+    return winners
+
+
 def team_abbreviations() -> dict[int, str]:
     return {t["id"]: t["abbreviation"] for t in teams.get_teams()}
