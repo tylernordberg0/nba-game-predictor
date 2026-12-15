@@ -119,3 +119,4 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-14,0022600356,BKN @ DET,DET,0.6580,-325.0000,-0.1067,skip,-325 is shorter than the -250 cap,2026-12-14T15:30:09Z
 2026-12-14,0022600361,GSW @ MEM,MEM,0.6446,-101.0000,0.1421,skip,"edge +14.2% looks too good: Ty Jerome (29 min), Cameron Boozer (31 min) out",2026-12-14T15:30:09Z
 2026-12-14,0022600357,PHI @ ORL,ORL,0.6345,108.0000,0.1538,skip,"edge +15.4% looks too good: Franz Wagner (36 min), Paolo Banchero (34 min) out",2026-12-14T15:30:09Z
+2026-12-15,0022600366,SAS @ CLE,SAS,0.7685,-194.0000,0.1086,skip,edge +10.9% looks too good: De'Aaron Fox (30 min) out,2026-12-15T16:21:17Z
