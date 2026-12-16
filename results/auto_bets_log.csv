@@ -120,3 +120,11 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-14,0022600361,GSW @ MEM,MEM,0.6446,-101.0000,0.1421,skip,"edge +14.2% looks too good: Ty Jerome (29 min), Cameron Boozer (31 min) out",2026-12-14T15:30:09Z
 2026-12-14,0022600357,PHI @ ORL,ORL,0.6345,108.0000,0.1538,skip,"edge +15.4% looks too good: Franz Wagner (36 min), Paolo Banchero (34 min) out",2026-12-14T15:30:09Z
 2026-12-15,0022600366,SAS @ CLE,SAS,0.7685,-194.0000,0.1086,skip,edge +10.9% looks too good: De'Aaron Fox (30 min) out,2026-12-15T16:21:17Z
+2026-12-16,0022600372,CLE @ ORL,ORL,0.8068,-172.0000,0.1744,skip,"edge +17.4% looks too good: Paolo Banchero (34 min), Franz Wagner (36 min) out",2026-12-16T15:30:04Z
+2026-12-16,0022600379,MIL @ HOU,HOU,0.8013,-920.0000,-0.1007,skip,-920 is shorter than the -250 cap,2026-12-16T15:30:04Z
+2026-12-16,0022600368,WAS @ BOS,BOS,0.7870,-543.0000,-0.0574,skip,-543 is shorter than the -250 cap,2026-12-16T15:30:04Z
+2026-12-16,0022600378,SAC @ OKC,OKC,0.7279,-700.0000,-0.1471,skip,-700 is shorter than the -250 cap,2026-12-16T15:30:04Z
+2026-12-16,0022600380,LAL @ MIN,MIN,0.6824,-147.0000,0.0872,skip,edge +8.7% looks too good: Anthony Edwards (34 min) out,2026-12-16T15:30:04Z
+2026-12-16,0022600370,PHX @ DET,DET,0.6772,-202.0000,0.0083,skip,-202 is worse than the -183 limit,2026-12-16T15:30:04Z
+2026-12-16,0022600371,GSW @ IND,IND,0.6522,-162.0000,0.0339,bet,,2026-12-16T15:30:04Z
+2026-12-16,0022600369,LAC @ CHA,CHA,0.6222,-160.0000,0.0069,skip,-160 is worse than the -145 limit,2026-12-16T15:30:04Z
