@@ -136,3 +136,5 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-18,0022600394,SAC @ NOP,NOP,0.7333,-308.0000,-0.0216,skip,-308 is shorter than the -250 cap,2026-12-18T15:30:10Z
 2026-12-18,0022600395,CHI @ SAS,SAS,0.6646,-597.0000,-0.1919,skip,-597 is shorter than the -250 cap,2026-12-18T15:30:10Z
 2026-12-18,0022600393,LAL @ MIN,MIN,0.6081,-141.0000,0.0230,skip,-141 is worse than the -137 limit,2026-12-18T15:30:10Z
+2026-12-19,0022600396,POR @ CHA,CHA,0.6879,150.0000,0.2879,bet,,2026-12-19T15:31:10Z
+2026-12-19,0022600398,CHI @ DAL,DAL,0.6185,-229.0000,-0.0776,skip,-229 is worse than the -142 limit,2026-12-19T15:31:10Z
