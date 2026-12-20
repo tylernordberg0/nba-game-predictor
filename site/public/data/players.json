@@ -1,6 +1,6 @@
 {
  "season": "2026-27",
- "updated_at": "2026-12-19T15:31:15Z",
+ "updated_at": "2026-12-20T15:34:14Z",
  "teams": {
   "ATL": [
    {
@@ -16,27 +16,27 @@
     "name": "Dyson Daniels",
     "key": "dyson daniels",
     "min": 32.4,
-    "pts": 9.5,
-    "gp": 26,
-    "gs": 26,
+    "pts": 9.4,
+    "gp": 27,
+    "gs": 27,
     "starter": true
    },
    {
     "name": "Nickeil Alexander-Walker",
     "key": "nickeil alexanderwalker",
     "min": 31.8,
-    "pts": 20.7,
-    "gp": 26,
-    "gs": 26,
+    "pts": 20.9,
+    "gp": 27,
+    "gs": 27,
     "starter": true
    },
    {
     "name": "Onyeka Okongwu",
     "key": "onyeka okongwu",
-    "min": 30.7,
-    "pts": 14.4,
-    "gp": 26,
-    "gs": 26,
+    "min": 30.5,
+    "pts": 14.2,
+    "gp": 27,
+    "gs": 27,
     "starter": true
    },
    {
@@ -60,45 +60,45 @@
    {
     "name": "Kingston Flemings",
     "key": "kingston flemings",
-    "min": 25.0,
-    "pts": 8.4,
-    "gp": 22,
-    "gs": 15,
+    "min": 25.3,
+    "pts": 8.5,
+    "gp": 23,
+    "gs": 16,
     "starter": true
    },
    {
     "name": "Luguentz Dort",
     "key": "luguentz dort",
-    "min": 25.0,
-    "pts": 9.7,
-    "gp": 24,
-    "gs": 5,
+    "min": 25.2,
+    "pts": 9.5,
+    "gp": 25,
+    "gs": 6,
     "starter": false
    },
    {
     "name": "Corey Kispert",
     "key": "corey kispert",
-    "min": 15.3,
-    "pts": 9.4,
-    "gp": 19,
+    "min": 16.1,
+    "pts": 9.7,
+    "gp": 20,
     "gs": 0,
     "starter": false
    },
    {
     "name": "Jock Landale",
     "key": "jock landale",
-    "min": 15.1,
-    "pts": 7.2,
-    "gp": 13,
+    "min": 15.6,
+    "pts": 7.3,
+    "gp": 14,
     "gs": 0,
     "starter": false
    },
    {
     "name": "Zuby Ejiofor",
     "key": "zuby ejiofor",
-    "min": 14.9,
-    "pts": 5.4,
-    "gp": 20,
+    "min": 15.0,
+    "pts": 5.5,
+    "gp": 21,
     "gs": 0,
     "starter": false
    },
@@ -114,9 +114,18 @@
    {
     "name": "RayJ Dennis",
     "key": "rayj dennis",
-    "min": 7.9,
-    "pts": 4.2,
-    "gp": 6,
+    "min": 8.0,
+    "pts": 4.3,
+    "gp": 7,
+    "gs": 0,
+    "starter": false
+   },
+   {
+    "name": "Jalen Wilson",
+    "key": "jalen wilson",
+    "min": 4.2,
+    "pts": 1.5,
+    "gp": 2,
     "gs": 0,
     "starter": false
    },
@@ -126,15 +135,6 @@
     "min": 4.1,
     "pts": 0.7,
     "gp": 7,
-    "gs": 0,
-    "starter": false
-   },
-   {
-    "name": "Jalen Wilson",
-    "key": "jalen wilson",
-    "min": 2.8,
-    "pts": 0.0,
-    "gp": 1,
     "gs": 0,
     "starter": false
    }
@@ -462,54 +462,54 @@
    {
     "name": "Naz Reid",
     "key": "naz reid",
-    "min": 32.7,
-    "pts": 16.6,
-    "gp": 26,
-    "gs": 26,
+    "min": 33.1,
+    "pts": 17.0,
+    "gp": 27,
+    "gs": 27,
     "starter": true
    },
    {
     "name": "Brandon Miller",
     "key": "brandon miller",
-    "min": 31.1,
-    "pts": 19.2,
-    "gp": 24,
-    "gs": 24,
+    "min": 31.4,
+    "pts": 19.1,
+    "gp": 25,
+    "gs": 25,
     "starter": true
    },
    {
     "name": "Moussa Diabaté",
     "key": "moussa diabate",
-    "min": 29.7,
-    "pts": 10.3,
-    "gp": 23,
-    "gs": 23,
+    "min": 30.0,
+    "pts": 10.1,
+    "gp": 24,
+    "gs": 24,
     "starter": true
    },
    {
     "name": "Grayson Allen",
     "key": "grayson allen",
-    "min": 28.2,
-    "pts": 14.5,
-    "gp": 22,
-    "gs": 11,
+    "min": 28.6,
+    "pts": 14.3,
+    "gp": 23,
+    "gs": 12,
     "starter": true
    },
    {
     "name": "Coby White",
     "key": "coby white",
-    "min": 25.7,
-    "pts": 18.1,
-    "gp": 18,
-    "gs": 18,
+    "min": 26.2,
+    "pts": 18.7,
+    "gp": 19,
+    "gs": 19,
     "starter": true
    },
    {
     "name": "Dennis Schröder",
     "key": "dennis schroder",
-    "min": 25.0,
-    "pts": 8.4,
-    "gp": 15,
+    "min": 24.4,
+    "pts": 8.0,
+    "gp": 16,
     "gs": 8,
     "starter": true
    },
@@ -525,9 +525,9 @@
    {
     "name": "Grant Williams",
     "key": "grant williams",
-    "min": 21.3,
-    "pts": 7.8,
-    "gp": 13,
+    "min": 20.7,
+    "pts": 7.6,
+    "gp": 14,
     "gs": 1,
     "starter": false
    },
@@ -543,27 +543,27 @@
    {
     "name": "Ryan Kalkbrenner",
     "key": "ryan kalkbrenner",
-    "min": 17.7,
-    "pts": 4.9,
-    "gp": 25,
+    "min": 17.6,
+    "pts": 4.8,
+    "gp": 26,
     "gs": 3,
     "starter": false
    },
    {
     "name": "Christian Anderson",
     "key": "christian anderson",
-    "min": 16.2,
-    "pts": 7.4,
-    "gp": 25,
+    "min": 16.1,
+    "pts": 7.2,
+    "gp": 26,
     "gs": 0,
     "starter": false
    },
    {
     "name": "Tidjane Salaün",
     "key": "tidjane salaun",
-    "min": 13.2,
+    "min": 13.1,
     "pts": 5.4,
-    "gp": 22,
+    "gp": 23,
     "gs": 0,
     "starter": false
    },
@@ -617,37 +617,28 @@
    {
     "name": "Norman Powell",
     "key": "norman powell",
-    "min": 29.4,
-    "pts": 21.0,
-    "gp": 17,
-    "gs": 17,
+    "min": 29.2,
+    "pts": 20.7,
+    "gp": 18,
+    "gs": 18,
     "starter": true
    },
    {
     "name": "Josh Giddey",
     "key": "josh giddey",
-    "min": 28.7,
-    "pts": 10.8,
-    "gp": 25,
-    "gs": 25,
+    "min": 28.5,
+    "pts": 10.4,
+    "gp": 26,
+    "gs": 26,
     "starter": true
    },
    {
     "name": "Matas Buzelis",
     "key": "matas buzelis",
-    "min": 28.2,
-    "pts": 15.7,
-    "gp": 27,
-    "gs": 27,
-    "starter": true
-   },
-   {
-    "name": "Isaac Okoro",
-    "key": "isaac okoro",
-    "min": 25.5,
-    "pts": 8.3,
-    "gp": 27,
-    "gs": 19,
+    "min": 28.1,
+    "pts": 15.8,
+    "gp": 28,
+    "gs": 28,
     "starter": true
    },
    {
@@ -660,29 +651,38 @@
     "starter": true
    },
    {
+    "name": "Isaac Okoro",
+    "key": "isaac okoro",
+    "min": 25.4,
+    "pts": 8.0,
+    "gp": 28,
+    "gs": 20,
+    "starter": true
+   },
+   {
     "name": "Nic Claxton",
     "key": "nic claxton",
-    "min": 20.8,
-    "pts": 8.1,
-    "gp": 17,
-    "gs": 2,
+    "min": 20.9,
+    "pts": 8.0,
+    "gp": 18,
+    "gs": 3,
     "starter": false
    },
    {
     "name": "Tre Jones",
     "key": "tre jones",
     "min": 20.3,
-    "pts": 12.1,
-    "gp": 27,
+    "pts": 12.5,
+    "gp": 28,
     "gs": 2,
     "starter": false
    },
    {
     "name": "Patrick Williams",
     "key": "patrick williams",
-    "min": 19.8,
-    "pts": 6.4,
-    "gp": 20,
+    "min": 20.2,
+    "pts": 6.5,
+    "gp": 21,
     "gs": 0,
     "starter": false
    },
@@ -690,16 +690,25 @@
     "name": "Buddy Hield",
     "key": "buddy hield",
     "min": 19.5,
-    "pts": 10.8,
-    "gp": 25,
+    "pts": 10.5,
+    "gp": 26,
     "gs": 8,
     "starter": false
    },
    {
     "name": "Jordan Hawkins",
     "key": "jordan hawkins",
-    "min": 14.5,
-    "pts": 6.8,
+    "min": 14.2,
+    "pts": 6.6,
+    "gp": 17,
+    "gs": 0,
+    "starter": false
+   },
+   {
+    "name": "Leonard Miller",
+    "key": "leonard miller",
+    "min": 13.5,
+    "pts": 5.8,
     "gp": 16,
     "gs": 0,
     "starter": false
@@ -710,15 +719,6 @@
     "min": 13.5,
     "pts": 5.8,
     "gp": 25,
-    "gs": 0,
-    "starter": false
-   },
-   {
-    "name": "Leonard Miller",
-    "key": "leonard miller",
-    "min": 13.1,
-    "pts": 5.2,
-    "gp": 15,
     "gs": 0,
     "starter": false
    },
@@ -734,9 +734,9 @@
    {
     "name": "Zach Collins",
     "key": "zach collins",
-    "min": 11.1,
-    "pts": 3.5,
-    "gp": 15,
+    "min": 11.4,
+    "pts": 3.7,
+    "gp": 16,
     "gs": 1,
     "starter": false
    },
@@ -752,9 +752,9 @@
    {
     "name": "Dailyn Swain",
     "key": "dailyn swain",
-    "min": 9.9,
-    "pts": 3.5,
-    "gp": 8,
+    "min": 9.7,
+    "pts": 3.4,
+    "gp": 9,
     "gs": 0,
     "starter": false
    },
@@ -936,10 +936,10 @@
    {
     "name": "Cooper Flagg",
     "key": "cooper flagg",
-    "min": 35.1,
-    "pts": 25.8,
-    "gp": 25,
-    "gs": 25,
+    "min": 35.0,
+    "pts": 26.6,
+    "gp": 26,
+    "gs": 26,
     "starter": true
    },
    {
@@ -961,83 +961,83 @@
     "starter": true
    },
    {
+    "name": "Zaccharie Risacher",
+    "key": "zaccharie risacher",
+    "min": 24.2,
+    "pts": 9.3,
+    "gp": 27,
+    "gs": 11,
+    "starter": false
+   },
+   {
     "name": "Daniel Gafford",
     "key": "daniel gafford",
-    "min": 24.0,
-    "pts": 10.5,
-    "gp": 26,
-    "gs": 26,
+    "min": 23.9,
+    "pts": 10.4,
+    "gp": 27,
+    "gs": 27,
     "starter": true
    },
    {
-    "name": "Zaccharie Risacher",
-    "key": "zaccharie risacher",
-    "min": 23.8,
-    "pts": 9.0,
-    "gp": 26,
-    "gs": 10,
-    "starter": false
+    "name": "Caleb Martin",
+    "key": "caleb martin",
+    "min": 23.0,
+    "pts": 6.5,
+    "gp": 20,
+    "gs": 17,
+    "starter": true
    },
    {
     "name": "Naji Marshall",
     "key": "naji marshall",
     "min": 23.0,
     "pts": 10.5,
-    "gp": 23,
+    "gp": 24,
     "gs": 2,
     "starter": false
    },
    {
-    "name": "Caleb Martin",
-    "key": "caleb martin",
-    "min": 22.8,
-    "pts": 6.4,
-    "gp": 19,
-    "gs": 16,
-    "starter": true
-   },
-   {
     "name": "Morez Johnson Jr.",
     "key": "morez johnson",
-    "min": 18.0,
-    "pts": 6.5,
-    "gp": 25,
-    "gs": 2,
+    "min": 18.7,
+    "pts": 6.8,
+    "gp": 26,
+    "gs": 3,
+    "starter": false
+   },
+   {
+    "name": "Santi Aldama",
+    "key": "santi aldama",
+    "min": 16.5,
+    "pts": 7.4,
+    "gp": 18,
+    "gs": 1,
     "starter": false
    },
    {
     "name": "Walter Clayton Jr.",
     "key": "walter clayton",
-    "min": 16.4,
-    "pts": 7.3,
-    "gp": 25,
+    "min": 16.5,
+    "pts": 7.6,
+    "gp": 26,
     "gs": 0,
     "starter": false
    },
    {
     "name": "Max Christie",
     "key": "max christie",
-    "min": 16.2,
-    "pts": 5.9,
-    "gp": 23,
-    "gs": 8,
-    "starter": false
-   },
-   {
-    "name": "Santi Aldama",
-    "key": "santi aldama",
     "min": 16.0,
-    "pts": 7.4,
-    "gp": 17,
-    "gs": 1,
+    "pts": 5.8,
+    "gp": 24,
+    "gs": 8,
     "starter": false
    },
    {
     "name": "Marcus Sasser",
     "key": "marcus sasser",
-    "min": 12.7,
-    "pts": 4.1,
-    "gp": 15,
+    "min": 12.0,
+    "pts": 3.8,
+    "gp": 16,
     "gs": 0,
     "starter": false
    },
@@ -1051,20 +1051,20 @@
     "starter": false
    },
    {
+    "name": "Moussa Cissé",
+    "key": "moussa cisse",
+    "min": 4.7,
+    "pts": 1.3,
+    "gp": 16,
+    "gs": 0,
+    "starter": false
+   },
+   {
     "name": "Tobi Lawal",
     "key": "tobi lawal",
     "min": 4.5,
     "pts": 1.4,
     "gp": 8,
-    "gs": 0,
-    "starter": false
-   },
-   {
-    "name": "Moussa Cissé",
-    "key": "moussa cisse",
-    "min": 4.4,
-    "pts": 1.1,
-    "gp": 15,
     "gs": 0,
     "starter": false
    },
@@ -1083,81 +1083,72 @@
     "name": "Nikola Jokić",
     "key": "nikola jokic",
     "min": 36.4,
-    "pts": 24.3,
-    "gp": 25,
-    "gs": 25,
+    "pts": 24.0,
+    "gp": 26,
+    "gs": 26,
     "starter": true
    },
    {
     "name": "Jamal Murray",
     "key": "jamal murray",
-    "min": 36.2,
-    "pts": 25.9,
-    "gp": 24,
-    "gs": 24,
+    "min": 36.3,
+    "pts": 26.0,
+    "gp": 25,
+    "gs": 25,
     "starter": true
    },
    {
     "name": "Christian Braun",
     "key": "christian braun",
-    "min": 33.1,
-    "pts": 12.9,
-    "gp": 24,
-    "gs": 24,
+    "min": 33.0,
+    "pts": 12.8,
+    "gp": 25,
+    "gs": 25,
     "starter": true
    },
    {
     "name": "Rui Hachimura",
     "key": "rui hachimura",
-    "min": 29.7,
-    "pts": 14.0,
-    "gp": 22,
-    "gs": 22,
+    "min": 29.9,
+    "pts": 13.8,
+    "gp": 23,
+    "gs": 23,
     "starter": true
    },
    {
     "name": "Cameron Johnson",
     "key": "cameron johnson",
-    "min": 28.0,
-    "pts": 12.0,
-    "gp": 22,
-    "gs": 22,
+    "min": 28.1,
+    "pts": 12.1,
+    "gp": 23,
+    "gs": 23,
     "starter": true
    },
    {
     "name": "Derrick Jones Jr.",
     "key": "derrick jones",
-    "min": 27.8,
-    "pts": 10.8,
-    "gp": 24,
+    "min": 27.5,
+    "pts": 10.9,
+    "gp": 25,
     "gs": 24,
     "starter": true
    },
    {
     "name": "Kris Dunn",
     "key": "kris dunn",
-    "min": 23.7,
+    "min": 23.4,
     "pts": 6.1,
-    "gp": 25,
+    "gp": 26,
     "gs": 13,
     "starter": true
    },
    {
     "name": "DeMar DeRozan",
     "key": "demar derozan",
-    "min": 21.8,
-    "pts": 10.5,
-    "gp": 23,
+    "min": 21.5,
+    "pts": 10.2,
+    "gp": 24,
     "gs": 0,
-    "starter": false
-   },
-   {
-    "name": "Julian Strawther",
-    "key": "julian strawther",
-    "min": 18.5,
-    "pts": 10.9,
-    "gp": 9,
-    "gs": 1,
     "starter": false
    },
    {
@@ -1179,6 +1170,15 @@
     "starter": false
    },
    {
+    "name": "Julian Strawther",
+    "key": "julian strawther",
+    "min": 17.5,
+    "pts": 9.8,
+    "gp": 10,
+    "gs": 1,
+    "starter": false
+   },
+   {
     "name": "Bryce Hopkins",
     "key": "bryce hopkins",
     "min": 13.3,
@@ -1192,7 +1192,7 @@
     "key": "marvin bagley",
     "min": 12.7,
     "pts": 6.1,
-    "gp": 25,
+    "gp": 26,
     "gs": 0,
     "starter": false
    },
@@ -1977,36 +1977,36 @@
     "name": "Austin Reaves",
     "key": "austin reaves",
     "min": 36.3,
-    "pts": 25.8,
-    "gp": 21,
-    "gs": 21,
+    "pts": 25.9,
+    "gp": 22,
+    "gs": 22,
     "starter": true
    },
    {
     "name": "Walker Kessler",
     "key": "walker kessler",
-    "min": 31.9,
+    "min": 32.0,
     "pts": 12.6,
-    "gp": 26,
-    "gs": 26,
+    "gp": 27,
+    "gs": 27,
     "starter": true
    },
    {
     "name": "Quentin Grimes",
     "key": "quentin grimes",
-    "min": 29.3,
-    "pts": 12.6,
-    "gp": 25,
-    "gs": 9,
+    "min": 29.6,
+    "pts": 13.1,
+    "gp": 26,
+    "gs": 10,
     "starter": false
    },
    {
     "name": "Jake LaRavia",
     "key": "jake laravia",
-    "min": 26.1,
-    "pts": 6.7,
-    "gp": 26,
-    "gs": 21,
+    "min": 26.5,
+    "pts": 7.0,
+    "gp": 27,
+    "gs": 22,
     "starter": true
    },
    {
@@ -2021,36 +2021,36 @@
    {
     "name": "Ziaire Williams",
     "key": "ziaire williams",
-    "min": 21.8,
-    "pts": 8.4,
-    "gp": 24,
-    "gs": 7,
+    "min": 22.2,
+    "pts": 8.6,
+    "gp": 25,
+    "gs": 8,
     "starter": false
    },
    {
     "name": "Sandro Mamukelashvili",
     "key": "sandro mamukelashvili",
     "min": 20.7,
-    "pts": 8.2,
-    "gp": 27,
+    "pts": 8.1,
+    "gp": 28,
     "gs": 0,
     "starter": false
    },
    {
     "name": "Collin Sexton",
     "key": "collin sexton",
-    "min": 17.4,
-    "pts": 9.9,
-    "gp": 26,
+    "min": 17.6,
+    "pts": 10.1,
+    "gp": 27,
     "gs": 0,
     "starter": false
    },
    {
     "name": "Jarred Vanderbilt",
     "key": "jarred vanderbilt",
-    "min": 10.5,
+    "min": 10.6,
     "pts": 1.5,
-    "gp": 19,
+    "gp": 20,
     "gs": 0,
     "starter": false
    },
@@ -2084,9 +2084,9 @@
    {
     "name": "Cameron Carr",
     "key": "cameron carr",
-    "min": 5.9,
-    "pts": 2.6,
-    "gp": 8,
+    "min": 6.1,
+    "pts": 2.7,
+    "gp": 9,
     "gs": 0,
     "starter": false
    },
@@ -3225,10 +3225,10 @@
    {
     "name": "Desmond Bane",
     "key": "desmond bane",
-    "min": 34.2,
-    "pts": 18.6,
-    "gp": 25,
-    "gs": 25,
+    "min": 34.3,
+    "pts": 18.8,
+    "gp": 26,
+    "gs": 26,
     "starter": true
    },
    {
@@ -3243,54 +3243,54 @@
    {
     "name": "Wendell Carter Jr.",
     "key": "wendell carter",
-    "min": 31.5,
-    "pts": 12.1,
-    "gp": 25,
-    "gs": 25,
+    "min": 31.6,
+    "pts": 11.9,
+    "gp": 26,
+    "gs": 26,
     "starter": true
    },
    {
     "name": "Anthony Black",
     "key": "anthony black",
-    "min": 31.3,
-    "pts": 13.5,
-    "gp": 22,
+    "min": 31.1,
+    "pts": 13.1,
+    "gp": 23,
     "gs": 13,
     "starter": true
    },
    {
     "name": "Tristan da Silva",
     "key": "tristan da silva",
-    "min": 29.8,
-    "pts": 14.0,
-    "gp": 24,
-    "gs": 5,
+    "min": 30.0,
+    "pts": 14.2,
+    "gp": 25,
+    "gs": 6,
     "starter": false
    },
    {
     "name": "Jalen Suggs",
     "key": "jalen suggs",
-    "min": 28.5,
-    "pts": 12.4,
-    "gp": 18,
-    "gs": 17,
+    "min": 28.7,
+    "pts": 12.9,
+    "gp": 19,
+    "gs": 18,
     "starter": true
    },
    {
     "name": "Goga Bitadze",
     "key": "goga bitadze",
-    "min": 18.7,
-    "pts": 5.8,
-    "gp": 24,
-    "gs": 9,
+    "min": 18.9,
+    "pts": 5.7,
+    "gp": 25,
+    "gs": 10,
     "starter": false
    },
    {
     "name": "Kevin Porter Jr.",
     "key": "kevin porter",
-    "min": 17.9,
-    "pts": 10.3,
-    "gp": 7,
+    "min": 18.5,
+    "pts": 10.6,
+    "gp": 8,
     "gs": 0,
     "starter": false
    },
@@ -3304,21 +3304,21 @@
     "starter": false
    },
    {
+    "name": "Nikola Vučević",
+    "key": "nikola vucevic",
+    "min": 14.1,
+    "pts": 4.3,
+    "gp": 24,
+    "gs": 1,
+    "starter": false
+   },
+   {
     "name": "Jevon Carter",
     "key": "jevon carter",
     "min": 13.5,
     "pts": 4.7,
     "gp": 21,
     "gs": 0,
-    "starter": false
-   },
-   {
-    "name": "Nikola Vučević",
-    "key": "nikola vucevic",
-    "min": 13.3,
-    "pts": 4.3,
-    "gp": 23,
-    "gs": 1,
     "starter": false
    },
    {
@@ -3645,28 +3645,28 @@
    {
     "name": "Deni Avdija",
     "key": "deni avdija",
-    "min": 32.9,
-    "pts": 24.0,
-    "gp": 25,
-    "gs": 25,
+    "min": 33.2,
+    "pts": 23.7,
+    "gp": 26,
+    "gs": 26,
     "starter": true
    },
    {
     "name": "Toumani Camara",
     "key": "toumani camara",
-    "min": 31.6,
-    "pts": 13.0,
-    "gp": 27,
-    "gs": 27,
+    "min": 31.9,
+    "pts": 13.4,
+    "gp": 28,
+    "gs": 28,
     "starter": true
    },
    {
     "name": "Ja Morant",
     "key": "ja morant",
-    "min": 30.1,
-    "pts": 17.8,
-    "gp": 12,
-    "gs": 12,
+    "min": 30.8,
+    "pts": 18.8,
+    "gp": 13,
+    "gs": 13,
     "starter": true
    },
    {
@@ -3681,55 +3681,55 @@
    {
     "name": "Jrue Holiday",
     "key": "jrue holiday",
-    "min": 28.0,
-    "pts": 13.8,
-    "gp": 22,
+    "min": 28.3,
+    "pts": 13.6,
+    "gp": 23,
     "gs": 1,
     "starter": false
    },
    {
     "name": "Donovan Clingan",
     "key": "donovan clingan",
-    "min": 27.5,
-    "pts": 11.3,
-    "gp": 27,
-    "gs": 27,
+    "min": 27.7,
+    "pts": 11.0,
+    "gp": 28,
+    "gs": 28,
     "starter": true
    },
    {
     "name": "Sidy Cissoko",
     "key": "sidy cissoko",
-    "min": 25.7,
-    "pts": 7.9,
-    "gp": 27,
+    "min": 25.3,
+    "pts": 7.7,
+    "gp": 28,
     "gs": 15,
     "starter": true
    },
    {
     "name": "Scoot Henderson",
     "key": "scoot henderson",
-    "min": 25.0,
-    "pts": 11.6,
-    "gp": 27,
+    "min": 25.1,
+    "pts": 11.9,
+    "gp": 28,
     "gs": 5,
     "starter": false
    },
    {
     "name": "Robert Williams III",
     "key": "robert williams",
-    "min": 16.5,
-    "pts": 5.6,
-    "gp": 21,
+    "min": 16.7,
+    "pts": 5.8,
+    "gp": 22,
     "gs": 0,
     "starter": false
    },
    {
     "name": "Jayson Kent",
     "key": "jayson kent",
-    "min": 14.4,
+    "min": 14.7,
     "pts": 5.1,
-    "gp": 16,
-    "gs": 5,
+    "gp": 17,
+    "gs": 6,
     "starter": false
    },
    {
