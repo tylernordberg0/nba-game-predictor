@@ -1,9 +1,9 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T15:32:44Z",
-  "export_date": "2026-12-23",
+  "generated_at": "2026-12-24T15:30:45Z",
+  "export_date": "2026-12-24",
   "board_date": "2026-12-23",
-  "results_through": "2026-12-22",
+  "results_through": "2026-12-23",
   "model_version": "v2",
   "odds_fetched_at": "2026-12-23T15:32:44Z",
   "rules": {
@@ -28,8 +28,8 @@
    "confidence": 0.8282,
    "rating": "BEST BET",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "BOS",
+   "correct": 1,
    "fair_odds": -482,
    "limit_odds": -395,
    "tip": "2026-12-24T00:40:00Z",
@@ -59,8 +59,8 @@
    "confidence": 0.7156,
    "rating": "BEST BET",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "HOU",
+   "correct": 1,
    "fair_odds": -251,
    "limit_odds": -218,
    "tip": "2026-12-24T00:40:00Z",
@@ -90,8 +90,8 @@
    "confidence": 0.7131,
    "rating": "BEST BET",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "DAL",
+   "correct": 1,
    "fair_odds": -248,
    "limit_odds": -215,
    "tip": "2026-12-24T03:10:00Z",
@@ -121,8 +121,8 @@
    "confidence": 0.7093,
    "rating": "BEST BET",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "CHI",
+   "correct": 0,
    "fair_odds": -243,
    "limit_odds": -211,
    "tip": "2026-12-24T00:40:00Z",
@@ -152,8 +152,8 @@
    "confidence": 0.6798,
    "rating": "BEST BET",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "CHA",
+   "correct": 0,
    "fair_odds": -212,
    "limit_odds": -185,
    "tip": "2026-12-24T00:10:00Z",
@@ -183,8 +183,8 @@
    "confidence": 0.6795,
    "rating": "BEST BET",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "MIN",
+   "correct": 1,
    "fair_odds": -212,
    "limit_odds": -185,
    "tip": "2026-12-24T01:10:00Z",
@@ -214,8 +214,8 @@
    "confidence": 0.6422,
    "rating": "Good",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "DEN",
+   "correct": 0,
    "fair_odds": -179,
    "limit_odds": -157,
    "tip": "2026-12-24T03:10:00Z",
@@ -245,8 +245,8 @@
    "confidence": 0.6257,
    "rating": "Good",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "LAC",
+   "correct": 0,
    "fair_odds": -167,
    "limit_odds": -147,
    "tip": "2026-12-24T03:40:00Z",
@@ -276,8 +276,8 @@
    "confidence": 0.5925,
    "rating": "Good",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "MEM",
+   "correct": 1,
    "fair_odds": -145,
    "limit_odds": -128,
    "tip": "2026-12-24T01:10:00Z",
@@ -307,8 +307,8 @@
    "confidence": 0.5783,
    "rating": "Lean",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "IND",
+   "correct": 1,
    "fair_odds": -137,
    "limit_odds": -121,
    "tip": "2026-12-24T02:10:00Z",
@@ -338,8 +338,8 @@
    "confidence": 0.5776,
    "rating": "Lean",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "CLE",
+   "correct": 0,
    "fair_odds": -136,
    "limit_odds": -121,
    "tip": "2026-12-24T00:10:00Z",
@@ -369,8 +369,8 @@
    "confidence": 0.554,
    "rating": "Lean",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "UTA",
+   "correct": 0,
    "fair_odds": -124,
    "limit_odds": -110,
    "tip": "2026-12-24T00:40:00Z",
@@ -400,8 +400,8 @@
    "confidence": 0.5251,
    "rating": "Lean",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "ATL",
+   "correct": 1,
    "fair_odds": -110,
    "limit_odds": 102,
    "tip": "2026-12-24T00:10:00Z",
@@ -431,8 +431,8 @@
    "confidence": 0.5184,
    "rating": "Toss-up",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "OKC",
+   "correct": 1,
    "fair_odds": -107,
    "limit_odds": 105,
    "tip": "2026-12-24T01:10:00Z",
@@ -462,8 +462,8 @@
    "confidence": 0.5107,
    "rating": "Toss-up",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null,
+   "winner": "SAS",
+   "correct": 1,
    "fair_odds": -104,
    "limit_odds": 109,
    "tip": "2026-12-24T00:40:00Z",
@@ -4214,8 +4214,8 @@
    "confidence": 0.8282,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "BOS",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4226,8 +4226,8 @@
    "confidence": 0.7156,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "HOU",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4238,8 +4238,8 @@
    "confidence": 0.7131,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "DAL",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4250,8 +4250,8 @@
    "confidence": 0.7093,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "CHI",
+   "correct": 0
   },
   {
    "date": "2026-12-23",
@@ -4262,8 +4262,8 @@
    "confidence": 0.6798,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "CHA",
+   "correct": 0
   },
   {
    "date": "2026-12-23",
@@ -4274,8 +4274,8 @@
    "confidence": 0.6795,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "MIN",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4286,8 +4286,8 @@
    "confidence": 0.6422,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "DEN",
+   "correct": 0
   },
   {
    "date": "2026-12-23",
@@ -4298,8 +4298,8 @@
    "confidence": 0.6257,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "LAC",
+   "correct": 0
   },
   {
    "date": "2026-12-23",
@@ -4310,8 +4310,8 @@
    "confidence": 0.5925,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "MEM",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4322,8 +4322,8 @@
    "confidence": 0.5783,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "IND",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4334,8 +4334,8 @@
    "confidence": 0.5776,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "CLE",
+   "correct": 0
   },
   {
    "date": "2026-12-23",
@@ -4346,8 +4346,8 @@
    "confidence": 0.554,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "UTA",
+   "correct": 0
   },
   {
    "date": "2026-12-23",
@@ -4358,8 +4358,8 @@
    "confidence": 0.5251,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "ATL",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4370,8 +4370,8 @@
    "confidence": 0.5184,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "OKC",
+   "correct": 1
   },
   {
    "date": "2026-12-23",
@@ -4382,8 +4382,8 @@
    "confidence": 0.5107,
    "model_version": "v2",
    "predicted_at": "2026-12-23T15:32:44Z",
-   "winner": null,
-   "correct": null
+   "winner": "SAS",
+   "correct": 1
   }
  ],
  "bets": [
@@ -5114,8 +5114,8 @@
    "stake": 10.0,
    "book": "draftkings",
    "placed_at": "2026-12-23T15:32:44Z",
-   "result": null,
-   "profit": null,
+   "result": "W",
+   "profit": 4.5872,
    "source": "auto"
   },
   {
@@ -5131,8 +5131,8 @@
    "stake": 10.0,
    "book": "draftkings",
    "placed_at": "2026-12-23T15:32:44Z",
-   "result": null,
-   "profit": null,
+   "result": "L",
+   "profit": -10.0,
    "source": "auto"
   }
  ],
