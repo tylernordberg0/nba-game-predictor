@@ -167,3 +167,7 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-26,0022600445,MEM @ LAC,MEM,0.6409,-359.0000,-0.1412,skip,-359 is shorter than the -250 cap,2026-12-26T15:31:46Z
 2026-12-26,0022600438,POR @ WAS,WAS,0.6140,196.0000,0.2762,bet,,2026-12-26T15:31:46Z
 2026-12-26,0022600443,DET @ CHI,CHI,0.6021,155.0000,0.2100,skip,edge +21.0% looks too good: Caleb Wilson (31 min) out,2026-12-26T15:31:46Z
+2026-12-27,0022600450,MIL @ ORL,ORL,0.8282,-344.0000,0.0534,skip,-344 is shorter than the -250 cap,2026-12-27T15:33:01Z
+2026-12-27,0022600453,ATL @ SAS,SAS,0.6896,-227.0000,-0.0046,skip,-227 is worse than the -193 limit,2026-12-27T15:33:01Z
+2026-12-27,0022600446,OKC @ HOU,HOU,0.6739,-1180.0000,-0.2479,skip,-1180 is shorter than the -250 cap,2026-12-27T15:33:01Z
+2026-12-27,0022600452,POR @ DET,DET,0.6712,-130.0000,0.1060,skip,edge +10.6% looks too good: Cade Cunningham (35 min) out,2026-12-27T15:33:01Z
