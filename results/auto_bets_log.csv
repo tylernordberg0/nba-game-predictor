@@ -171,3 +171,5 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-27,0022600453,ATL @ SAS,SAS,0.6896,-227.0000,-0.0046,skip,-227 is worse than the -193 limit,2026-12-27T15:33:01Z
 2026-12-27,0022600446,OKC @ HOU,HOU,0.6739,-1180.0000,-0.2479,skip,-1180 is shorter than the -250 cap,2026-12-27T15:33:01Z
 2026-12-27,0022600452,POR @ DET,DET,0.6712,-130.0000,0.1060,skip,edge +10.6% looks too good: Cade Cunningham (35 min) out,2026-12-27T15:33:01Z
+2026-12-28,0022600459,CLE @ BOS,BOS,0.8144,-405.0000,0.0124,skip,-405 is shorter than the -250 cap,2026-12-28T15:30:09Z
+2026-12-28,0022600461,MIN @ DEN,DEN,0.7537,-216.0000,0.0702,bet,,2026-12-28T15:30:09Z
