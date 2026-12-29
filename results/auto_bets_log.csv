@@ -173,3 +173,6 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-27,0022600452,POR @ DET,DET,0.6712,-130.0000,0.1060,skip,edge +10.6% looks too good: Cade Cunningham (35 min) out,2026-12-27T15:33:01Z
 2026-12-28,0022600459,CLE @ BOS,BOS,0.8144,-405.0000,0.0124,skip,-405 is shorter than the -250 cap,2026-12-28T15:30:09Z
 2026-12-28,0022600461,MIN @ DEN,DEN,0.7537,-216.0000,0.0702,bet,,2026-12-28T15:30:09Z
+2026-12-29,0022600467,MIL @ OKC,OKC,0.8455,-640.0000,-0.0194,skip,-640 is shorter than the -250 cap,2026-12-29T15:30:08Z
+2026-12-29,0022600464,LAC @ IND,IND,0.8354,-277.0000,0.1007,skip,-277 is shorter than the -250 cap,2026-12-29T15:30:08Z
+2026-12-29,0022600465,MIA @ DAL,DAL,0.6975,103.0000,0.2049,skip,"edge +20.5% looks too good: P.J. Washington (30 min), Kyrie Irving (31 min) out",2026-12-29T15:30:08Z
