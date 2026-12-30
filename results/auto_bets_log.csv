@@ -176,3 +176,4 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-29,0022600467,MIL @ OKC,OKC,0.8455,-640.0000,-0.0194,skip,-640 is shorter than the -250 cap,2026-12-29T15:30:08Z
 2026-12-29,0022600464,LAC @ IND,IND,0.8354,-277.0000,0.1007,skip,-277 is shorter than the -250 cap,2026-12-29T15:30:08Z
 2026-12-29,0022600465,MIA @ DAL,DAL,0.6975,103.0000,0.2049,skip,"edge +20.5% looks too good: P.J. Washington (30 min), Kyrie Irving (31 min) out",2026-12-29T15:30:08Z
+2026-12-30,0022600471,NOP @ DET,DET,0.6836,-371.0000,-0.1041,skip,-371 is shorter than the -250 cap,2026-12-30T15:30:09Z
