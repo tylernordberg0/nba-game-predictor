@@ -177,3 +177,8 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-29,0022600464,LAC @ IND,IND,0.8354,-277.0000,0.1007,skip,-277 is shorter than the -250 cap,2026-12-29T15:30:08Z
 2026-12-29,0022600465,MIA @ DAL,DAL,0.6975,103.0000,0.2049,skip,"edge +20.5% looks too good: P.J. Washington (30 min), Kyrie Irving (31 min) out",2026-12-29T15:30:08Z
 2026-12-30,0022600471,NOP @ DET,DET,0.6836,-371.0000,-0.1041,skip,-371 is shorter than the -250 cap,2026-12-30T15:30:09Z
+2026-12-31,0022600484,MIA @ OKC,OKC,0.7627,-134.0000,0.1901,skip,"edge +19.0% looks too good: Chet Holmgren (30 min), Ajay Mitchell (29 min), Jalen Williams (32 min) out",2026-12-31T15:30:59Z
+2026-12-31,0022600478,MIL @ ATL,ATL,0.7320,-438.0000,-0.0821,skip,-438 is shorter than the -250 cap,2026-12-31T15:30:59Z
+2026-12-31,0022600479,LAC @ CLE,CLE,0.7088,-520.0000,-0.1299,skip,-520 is shorter than the -250 cap,2026-12-31T15:30:59Z
+2026-12-31,0022600482,BKN @ SAC,BKN,0.6101,-197.0000,-0.0532,skip,-197 is worse than the -138 limit,2026-12-31T15:30:59Z
+2026-12-31,0022600483,LAL @ NOP,LAL,0.6019,-564.0000,-0.2475,skip,-564 is shorter than the -250 cap,2026-12-31T15:30:59Z
