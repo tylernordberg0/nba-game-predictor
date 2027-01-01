@@ -182,3 +182,7 @@ date,game_id,matchup,pick,model_prob,odds,edge,decision,reason,checked_at
 2026-12-31,0022600479,LAC @ CLE,CLE,0.7088,-520.0000,-0.1299,skip,-520 is shorter than the -250 cap,2026-12-31T15:30:59Z
 2026-12-31,0022600482,BKN @ SAC,BKN,0.6101,-197.0000,-0.0532,skip,-197 is worse than the -138 limit,2026-12-31T15:30:59Z
 2026-12-31,0022600483,LAL @ NOP,LAL,0.6019,-564.0000,-0.2475,skip,-564 is shorter than the -250 cap,2026-12-31T15:30:59Z
+2027-01-01,0022600491,BOS @ UTA,BOS,0.7594,-348.0000,-0.0174,skip,-348 is shorter than the -250 cap,2027-01-01T15:31:20Z
+2027-01-01,0022600486,SAS @ WAS,SAS,0.7449,-690.0000,-0.1286,skip,-690 is shorter than the -250 cap,2027-01-01T15:31:20Z
+2027-01-01,0022600489,PHI @ MIL,PHI,0.6734,-660.0000,-0.1950,skip,-660 is shorter than the -250 cap,2027-01-01T15:31:20Z
+2027-01-01,0022600488,LAC @ TOR,TOR,0.6619,-379.0000,-0.1293,skip,-379 is shorter than the -250 cap,2027-01-01T15:31:20Z
